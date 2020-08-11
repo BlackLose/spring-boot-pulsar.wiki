@@ -24,7 +24,7 @@
 <a name="EAG9V"></a>
 #### 生产者使用示例
 注入{#**PulsarTemplate**}，参数{**tenancy**、**namespace**}为空时默认使用配置文件指定的值
-```json
+```java
 /**
  * 生产者发送消息示例
  * @author Pig/linxiaofa
