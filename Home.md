@@ -2,7 +2,7 @@
 
 <a name="RjXXl"></a>
 ### 一、背景
-当前电商中台使用的消息中间件是Pulsar，为保持统一，方便使用，需要封装一个Pulsar的公共组件，用于消息发送和接收，减少重复造轮子。
+为保持统一，方便使用，需要封装一个Pulsar的公共组件，用于消息发送和接收，减少重复造轮子。
 <a name="3bgo5"></a>
 ### 二、生产者
 <a name="koFTf"></a>
@@ -36,7 +36,7 @@ public class ProducerSend {
     @Autowired
     private PulsarTemplate pulsarTemplate;
 
-  	/**
+    /**
      * 同步发送消息
      */
     public void send() throws PulsarClientException {
@@ -53,7 +53,7 @@ public class ProducerSend {
         }
     }
 
-		/**
+    /**
      * 同步发送延时消息
      */
     public void sendByDelay() throws PulsarClientException {
