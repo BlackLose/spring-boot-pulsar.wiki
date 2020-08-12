@@ -92,19 +92,10 @@ public class ProducerSend {
 <a name="Vu981"></a>
 ### 四、使用指北
 <a name="N4vil"></a>
-#### 1、引入commons-pulsar组件
-```xml
-<dependency>
-     <groupId>com.shopline.commons</groupId>
-     <artifactId>commons-pulsar</artifactId>
-     <version>${project.version}</version>
-</dependency>
-```
-<a name="RvLUY"></a>
-#### 2、引入注解
+#### 1、引入注解
 继承{#ConsumerMessageListener}，或实现{#MessageListener}类，并配置@PulsarListener注解
 <a name="jReVc"></a>
-#### 3、配置文件属性说明
+#### 2、配置文件属性说明
 | **配置项** | **示例值** | **说明** |
 | --- | --- | --- |
 | pulsar.serviceUrl | pulsar://127.0.0.1:6650 | Pulsar服务器地址 |
